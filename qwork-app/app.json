@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Qwork",
+    "slug": "qwork-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#131313",
+    "scheme": "qwork",
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
