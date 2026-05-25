@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Secrets - NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# Local database (dev only)
+*.sqlite
+*.db
+
+# Build output
+build/
+*.apk
+*.ipa
+
+# OS / editor noise
+.DS_Store
+*.log
+.vscode/
+.idea/
